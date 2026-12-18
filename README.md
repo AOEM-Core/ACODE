@@ -1,6 +1,6 @@
 # Acode for Windows
 
-Download [Acode Setup](https://github.com/XujueKing/ACODE/releases/latest/download/Acode-Setup.exe) for Windows x64 or [verify its SHA-256 checksum](https://github.com/XujueKing/ACODE/releases/latest/download/Acode-Setup.exe.sha256).
+Download [Acode Setup](https://github.com/AOEM-Core/ACODE/releases/latest/download/Acode-Setup.exe) for Windows x64 or [verify its SHA-256 checksum](https://github.com/AOEM-Core/ACODE/releases/latest/download/Acode-Setup.exe.sha256).
 
 Close Acode before upgrading. Run the installer under your own Windows account. On first launch, register a UCA identity or use an existing authorized identity. The installer does not include a personal account.
 
